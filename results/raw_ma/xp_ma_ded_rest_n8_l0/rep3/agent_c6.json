@@ -1,0 +1,98 @@
+{
+ "detector": "ded",
+ "events": [
+  {
+   "idx": 0,
+   "type": "partial",
+   "onset_s": 19.869553487671496,
+   "dur_s": 17.862762937872848,
+   "cross_s": 20.400107673,
+   "detect_s": 20.400107673,
+   "first_req_s": 20.400107673,
+   "first_decision_s": 21.302063836,
+   "resolved_s": 28.20010767,
+   "final": "RESOLVED",
+   "requests": 2,
+   "decisions": 2,
+   "local": 2,
+   "cloud": 0,
+   "late": 0,
+   "reevals": 1,
+   "reaction_ms": 901.9561629999977,
+   "resolve_ms": 7799.999997000001
+  },
+  {
+   "idx": 1,
+   "type": "normal",
+   "onset_s": 122.55668528119757,
+   "dur_s": 17.583947753777355,
+   "cross_s": 123.100107749,
+   "detect_s": 123.100107749,
+   "first_req_s": 123.100107749,
+   "first_decision_s": 123.95911222,
+   "resolved_s": 126.50010781,
+   "final": "RESOLVED",
+   "requests": 1,
+   "decisions": 1,
+   "local": 1,
+   "cloud": 0,
+   "late": 0,
+   "reevals": 0,
+   "reaction_ms": 859.0044709999916,
+   "resolve_ms": 3400.000061
+  },
+  {
+   "idx": 2,
+   "type": "normal",
+   "onset_s": 152.33825858949987,
+   "dur_s": 18.582239439787113,
+   "cross_s": 152.900107746,
+   "detect_s": 152.900107746,
+   "first_req_s": 152.900107746,
+   "first_decision_s": 153.75477547,
+   "resolved_s": 156.200110006,
+   "final": "RESOLVED",
+   "requests": 1,
+   "decisions": 1,
+   "local": 1,
+   "cloud": 0,
+   "late": 0,
+   "reevals": 0,
+   "reaction_ms": 854.6677239999951,
+   "resolve_ms": 3300.002259999985
+  }
+ ],
+ "id": "c6",
+ "mode": "rest",
+ "params": {
+  "deadline_ms": 2000,
+  "duration_s": 180,
+  "extra": {
+   "loss_pct": "0.0",
+   "n": "8"
+  },
+  "fix": 27,
+  "max_reeval": 2,
+  "mean_gap_s": 10,
+  "mix": "0.6,0.3,0.1",
+  "naive_interval_s": 1,
+  "poll_interval_s": 5,
+  "task_streams": 8,
+  "tel_streams": 4,
+  "threshold": 30,
+  "warmup_s": 10
+ },
+ "rep": 3,
+ "schema": "rpcbench.ma.agent/1",
+ "seed": 3007,
+ "totals": {
+  "by_kind": {
+   "new": 3,
+   "reeval": 1
+  },
+  "errors": 0,
+  "requests": 4,
+  "stream_wait_p99_ms": 0.000502,
+  "tel_msgs_per_s": 1969.5555555555557
+ }
+}

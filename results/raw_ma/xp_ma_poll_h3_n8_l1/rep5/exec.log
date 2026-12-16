@@ -1,0 +1,116 @@
+2026-12-01 04:31:53,807 [INFO] __init__: Minitopo version unknown
+2026-12-01 04:31:53,807 [INFO] __init__: {'topoType': 'Generic', 'router': ['r0,10.0.1.0/24,10.0.1.1', 'r1,10.0.2.0/24,10.0.2.1'], 'client': ['c0,r0,10.0.1.2', 'c1,r0,10.0.1.3', 'c2,r0,10.0.1.4', 'c3,r0,10.0.1.5', 'c4,r0,10.0.1.6', 'c5,r0,10.0.1.7', 'c6,r0,10.0.1.8', 'c7,r0,10.0.1.9'], 'server': ['s0,r1,10.0.2.2', 's1,r1,10.0.2.3'], 'link': ['c0,r0,1.0,1000,1000.0,0.0,0', 'c1,r0,1.0,1000,1000.0,0.0,0', 'c2,r0,1.0,1000,1000.0,0.0,0', 'c3,r0,1.0,1000,1000.0,0.0,0', 'c4,r0,1.0,1000,1000.0,0.0,0', 'c5,r0,1.0,1000,1000.0,0.0,0', 'c6,r0,1.0,1000,1000.0,0.0,0', 'c7,r0,1.0,1000,1000.0,0.0,0', 'r0,r1,18.0,100,50.0,1.0,0', 's0,r1,1.0,1000,1000.0,0.0,0', 's1,r1,20.0,1000,100.0,0.0,0'], 'transitSubnet': '172.31.0.0/16', 'changeNetem': 'false'}
+2026-12-01 04:31:53,807 [INFO] __init__: {'topoType': 'Generic', 'router': ['r0,10.0.1.0/24,10.0.1.1', 'r1,10.0.2.0/24,10.0.2.1'], 'client': ['c0,r0,10.0.1.2', 'c1,r0,10.0.1.3', 'c2,r0,10.0.1.4', 'c3,r0,10.0.1.5', 'c4,r0,10.0.1.6', 'c5,r0,10.0.1.7', 'c6,r0,10.0.1.8', 'c7,r0,10.0.1.9'], 'server': ['s0,r1,10.0.2.2', 's1,r1,10.0.2.3'], 'link': ['c0,r0,1.0,1000,1000.0,0.0,0', 'c1,r0,1.0,1000,1000.0,0.0,0', 'c2,r0,1.0,1000,1000.0,0.0,0', 'c3,r0,1.0,1000,1000.0,0.0,0', 'c4,r0,1.0,1000,1000.0,0.0,0', 'c5,r0,1.0,1000,1000.0,0.0,0', 'c6,r0,1.0,1000,1000.0,0.0,0', 'c7,r0,1.0,1000,1000.0,0.0,0', 'r0,r1,18.0,100,50.0,1.0,0', 's0,r1,1.0,1000,1000.0,0.0,0', 's1,r1,20.0,1000,100.0,0.0,0'], 'transitSubnet': '172.31.0.0/16', 'changeNetem': 'false'}
+2026-12-01 04:31:53,808 [INFO] __init__: Initializing GenericTopo...
+2026-12-01 04:31:53,809 [INFO] apply_topo: Using topo Generic Multi-Router Topology (Routers: 2, Hosts: 10)
+2026-12-01 04:31:53,809 [INFO] apply_topo_config: Using topo config <topos.generic.GenericConfig object at 0x789017d52dd0>
+2026-12-01 04:31:55,506 [INFO] disable_tso: Disable TSO, GSO and GRO on all interfaces of all nodes
+2026-12-01 04:31:55,842 [INFO] configure_interfaces: Configuring interfaces for GenericConfig...
+2026-12-01 04:31:55,842 [INFO] configure_bottleneck: tc qdisc del dev bs_l_0_1-eth1 root; tc qdisc del dev bs_l_0_1-eth1 ingress 
+2026-12-01 04:31:55,847 [INFO] configure_bottleneck: tc qdisc del dev bs_l_0_1-eth2 root; tc qdisc del dev bs_l_0_1-eth2 ingress 
+2026-12-01 04:31:55,853 [INFO] configure_bottleneck: tc qdisc del dev bs_l_0_2-eth1 root; tc qdisc del dev bs_l_0_2-eth1 ingress 
+2026-12-01 04:31:55,858 [INFO] configure_bottleneck: tc qdisc del dev bs_l_0_2-eth2 root; tc qdisc del dev bs_l_0_2-eth2 ingress 
+2026-12-01 04:31:55,863 [INFO] configure_bottleneck: tc qdisc add dev bs_l_0_1-eth2 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:55,866 [INFO] configure_bottleneck: tc qdisc add dev bs_l_0_2-eth2 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:55,869 [INFO] configure_bottleneck: tc qdisc add dev bs_l_0_2-eth1 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:55,872 [INFO] configure_bottleneck: tc qdisc add dev bs_l_0_1-eth1 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:55,875 [INFO] configure_bottleneck: tc qdisc del dev bs_l_1_1-eth1 root; tc qdisc del dev bs_l_1_1-eth1 ingress 
+2026-12-01 04:31:55,880 [INFO] configure_bottleneck: tc qdisc del dev bs_l_1_1-eth2 root; tc qdisc del dev bs_l_1_1-eth2 ingress 
+2026-12-01 04:31:55,885 [INFO] configure_bottleneck: tc qdisc del dev bs_l_1_2-eth1 root; tc qdisc del dev bs_l_1_2-eth1 ingress 
+2026-12-01 04:31:55,890 [INFO] configure_bottleneck: tc qdisc del dev bs_l_1_2-eth2 root; tc qdisc del dev bs_l_1_2-eth2 ingress 
+2026-12-01 04:31:55,895 [INFO] configure_bottleneck: tc qdisc add dev bs_l_1_1-eth2 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:55,898 [INFO] configure_bottleneck: tc qdisc add dev bs_l_1_2-eth2 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:55,901 [INFO] configure_bottleneck: tc qdisc add dev bs_l_1_2-eth1 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:55,904 [INFO] configure_bottleneck: tc qdisc add dev bs_l_1_1-eth1 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:55,906 [INFO] configure_bottleneck: tc qdisc del dev bs_l_2_1-eth1 root; tc qdisc del dev bs_l_2_1-eth1 ingress 
+2026-12-01 04:31:55,912 [INFO] configure_bottleneck: tc qdisc del dev bs_l_2_1-eth2 root; tc qdisc del dev bs_l_2_1-eth2 ingress 
+2026-12-01 04:31:55,918 [INFO] configure_bottleneck: tc qdisc del dev bs_l_2_2-eth1 root; tc qdisc del dev bs_l_2_2-eth1 ingress 
+2026-12-01 04:31:55,923 [INFO] configure_bottleneck: tc qdisc del dev bs_l_2_2-eth2 root; tc qdisc del dev bs_l_2_2-eth2 ingress 
+2026-12-01 04:31:55,929 [INFO] configure_bottleneck: tc qdisc add dev bs_l_2_1-eth2 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:55,932 [INFO] configure_bottleneck: tc qdisc add dev bs_l_2_2-eth2 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:55,934 [INFO] configure_bottleneck: tc qdisc add dev bs_l_2_2-eth1 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:55,937 [INFO] configure_bottleneck: tc qdisc add dev bs_l_2_1-eth1 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:55,940 [INFO] configure_bottleneck: tc qdisc del dev bs_l_3_1-eth1 root; tc qdisc del dev bs_l_3_1-eth1 ingress 
+2026-12-01 04:31:55,945 [INFO] configure_bottleneck: tc qdisc del dev bs_l_3_1-eth2 root; tc qdisc del dev bs_l_3_1-eth2 ingress 
+2026-12-01 04:31:55,950 [INFO] configure_bottleneck: tc qdisc del dev bs_l_3_2-eth1 root; tc qdisc del dev bs_l_3_2-eth1 ingress 
+2026-12-01 04:31:55,955 [INFO] configure_bottleneck: tc qdisc del dev bs_l_3_2-eth2 root; tc qdisc del dev bs_l_3_2-eth2 ingress 
+2026-12-01 04:31:55,960 [INFO] configure_bottleneck: tc qdisc add dev bs_l_3_1-eth2 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:55,963 [INFO] configure_bottleneck: tc qdisc add dev bs_l_3_2-eth2 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:55,966 [INFO] configure_bottleneck: tc qdisc add dev bs_l_3_2-eth1 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:55,969 [INFO] configure_bottleneck: tc qdisc add dev bs_l_3_1-eth1 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:55,972 [INFO] configure_bottleneck: tc qdisc del dev bs_l_4_1-eth1 root; tc qdisc del dev bs_l_4_1-eth1 ingress 
+2026-12-01 04:31:55,977 [INFO] configure_bottleneck: tc qdisc del dev bs_l_4_1-eth2 root; tc qdisc del dev bs_l_4_1-eth2 ingress 
+2026-12-01 04:31:55,984 [INFO] configure_bottleneck: tc qdisc del dev bs_l_4_2-eth1 root; tc qdisc del dev bs_l_4_2-eth1 ingress 
+2026-12-01 04:31:55,990 [INFO] configure_bottleneck: tc qdisc del dev bs_l_4_2-eth2 root; tc qdisc del dev bs_l_4_2-eth2 ingress 
+2026-12-01 04:31:55,995 [INFO] configure_bottleneck: tc qdisc add dev bs_l_4_1-eth2 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:55,998 [INFO] configure_bottleneck: tc qdisc add dev bs_l_4_2-eth2 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:56,001 [INFO] configure_bottleneck: tc qdisc add dev bs_l_4_2-eth1 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:56,004 [INFO] configure_bottleneck: tc qdisc add dev bs_l_4_1-eth1 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:56,006 [INFO] configure_bottleneck: tc qdisc del dev bs_l_5_1-eth1 root; tc qdisc del dev bs_l_5_1-eth1 ingress 
+2026-12-01 04:31:56,012 [INFO] configure_bottleneck: tc qdisc del dev bs_l_5_1-eth2 root; tc qdisc del dev bs_l_5_1-eth2 ingress 
+2026-12-01 04:31:56,018 [INFO] configure_bottleneck: tc qdisc del dev bs_l_5_2-eth1 root; tc qdisc del dev bs_l_5_2-eth1 ingress 
+2026-12-01 04:31:56,024 [INFO] configure_bottleneck: tc qdisc del dev bs_l_5_2-eth2 root; tc qdisc del dev bs_l_5_2-eth2 ingress 
+2026-12-01 04:31:56,030 [INFO] configure_bottleneck: tc qdisc add dev bs_l_5_1-eth2 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:56,033 [INFO] configure_bottleneck: tc qdisc add dev bs_l_5_2-eth2 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:56,036 [INFO] configure_bottleneck: tc qdisc add dev bs_l_5_2-eth1 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:56,039 [INFO] configure_bottleneck: tc qdisc add dev bs_l_5_1-eth1 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:56,042 [INFO] configure_bottleneck: tc qdisc del dev bs_l_6_1-eth1 root; tc qdisc del dev bs_l_6_1-eth1 ingress 
+2026-12-01 04:31:56,049 [INFO] configure_bottleneck: tc qdisc del dev bs_l_6_1-eth2 root; tc qdisc del dev bs_l_6_1-eth2 ingress 
+2026-12-01 04:31:56,055 [INFO] configure_bottleneck: tc qdisc del dev bs_l_6_2-eth1 root; tc qdisc del dev bs_l_6_2-eth1 ingress 
+2026-12-01 04:31:56,061 [INFO] configure_bottleneck: tc qdisc del dev bs_l_6_2-eth2 root; tc qdisc del dev bs_l_6_2-eth2 ingress 
+2026-12-01 04:31:56,067 [INFO] configure_bottleneck: tc qdisc add dev bs_l_6_1-eth2 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:56,070 [INFO] configure_bottleneck: tc qdisc add dev bs_l_6_2-eth2 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:56,073 [INFO] configure_bottleneck: tc qdisc add dev bs_l_6_2-eth1 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:56,076 [INFO] configure_bottleneck: tc qdisc add dev bs_l_6_1-eth1 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:56,079 [INFO] configure_bottleneck: tc qdisc del dev bs_l_7_1-eth1 root; tc qdisc del dev bs_l_7_1-eth1 ingress 
+2026-12-01 04:31:56,085 [INFO] configure_bottleneck: tc qdisc del dev bs_l_7_1-eth2 root; tc qdisc del dev bs_l_7_1-eth2 ingress 
+2026-12-01 04:31:56,091 [INFO] configure_bottleneck: tc qdisc del dev bs_l_7_2-eth1 root; tc qdisc del dev bs_l_7_2-eth1 ingress 
+2026-12-01 04:31:56,097 [INFO] configure_bottleneck: tc qdisc del dev bs_l_7_2-eth2 root; tc qdisc del dev bs_l_7_2-eth2 ingress 
+2026-12-01 04:31:56,102 [INFO] configure_bottleneck: tc qdisc add dev bs_l_7_1-eth2 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:56,105 [INFO] configure_bottleneck: tc qdisc add dev bs_l_7_2-eth2 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:56,109 [INFO] configure_bottleneck: tc qdisc add dev bs_l_7_2-eth1 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:56,112 [INFO] configure_bottleneck: tc qdisc add dev bs_l_7_1-eth1 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:56,116 [INFO] configure_bottleneck: tc qdisc del dev bs_l_8_1-eth1 root; tc qdisc del dev bs_l_8_1-eth1 ingress 
+2026-12-01 04:31:56,121 [INFO] configure_bottleneck: tc qdisc del dev bs_l_8_1-eth2 root; tc qdisc del dev bs_l_8_1-eth2 ingress 
+2026-12-01 04:31:56,127 [INFO] configure_bottleneck: tc qdisc del dev bs_l_8_2-eth1 root; tc qdisc del dev bs_l_8_2-eth1 ingress 
+2026-12-01 04:31:56,132 [INFO] configure_bottleneck: tc qdisc del dev bs_l_8_2-eth2 root; tc qdisc del dev bs_l_8_2-eth2 ingress 
+2026-12-01 04:31:56,137 [INFO] configure_bottleneck: tc qdisc add dev bs_l_8_1-eth2 root handle 10: netem loss 1.0 delay 18.0ms limit 50000
+2026-12-01 04:31:56,140 [INFO] configure_bottleneck: tc qdisc add dev bs_l_8_2-eth2 root handle 1:0 tbf rate 50.0mbit burst 15000 limit 362500.0
+2026-12-01 04:31:56,142 [INFO] configure_bottleneck: tc qdisc add dev bs_l_8_2-eth1 root handle 10: netem loss 1.0 delay 18.0ms limit 50000
+2026-12-01 04:31:56,145 [INFO] configure_bottleneck: tc qdisc add dev bs_l_8_1-eth1 root handle 1:0 tbf rate 50.0mbit burst 15000 limit 362500.0
+2026-12-01 04:31:56,148 [INFO] configure_bottleneck: tc qdisc del dev bs_l_9_1-eth1 root; tc qdisc del dev bs_l_9_1-eth1 ingress 
+2026-12-01 04:31:56,153 [INFO] configure_bottleneck: tc qdisc del dev bs_l_9_1-eth2 root; tc qdisc del dev bs_l_9_1-eth2 ingress 
+2026-12-01 04:31:56,158 [INFO] configure_bottleneck: tc qdisc del dev bs_l_9_2-eth1 root; tc qdisc del dev bs_l_9_2-eth1 ingress 
+2026-12-01 04:31:56,164 [INFO] configure_bottleneck: tc qdisc del dev bs_l_9_2-eth2 root; tc qdisc del dev bs_l_9_2-eth2 ingress 
+2026-12-01 04:31:56,169 [INFO] configure_bottleneck: tc qdisc add dev bs_l_9_1-eth2 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:56,172 [INFO] configure_bottleneck: tc qdisc add dev bs_l_9_2-eth2 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:56,175 [INFO] configure_bottleneck: tc qdisc add dev bs_l_9_2-eth1 root handle 10: netem  delay 1.0ms limit 50000
+2026-12-01 04:31:56,178 [INFO] configure_bottleneck: tc qdisc add dev bs_l_9_1-eth1 root handle 1:0 tbf rate 1000.0mbit burst 15000 limit 1625500.0
+2026-12-01 04:31:56,182 [INFO] configure_bottleneck: tc qdisc del dev bs_l_10_1-eth1 root; tc qdisc del dev bs_l_10_1-eth1 ingress 
+2026-12-01 04:31:56,187 [INFO] configure_bottleneck: tc qdisc del dev bs_l_10_1-eth2 root; tc qdisc del dev bs_l_10_1-eth2 ingress 
+2026-12-01 04:31:56,192 [INFO] configure_bottleneck: tc qdisc del dev bs_l_10_2-eth1 root; tc qdisc del dev bs_l_10_2-eth1 ingress 
+2026-12-01 04:31:56,198 [INFO] configure_bottleneck: tc qdisc del dev bs_l_10_2-eth2 root; tc qdisc del dev bs_l_10_2-eth2 ingress 
+2026-12-01 04:31:56,203 [INFO] configure_bottleneck: tc qdisc add dev bs_l_10_1-eth2 root handle 10: netem  delay 20.0ms limit 50000
+2026-12-01 04:31:56,206 [INFO] configure_bottleneck: tc qdisc add dev bs_l_10_2-eth2 root handle 1:0 tbf rate 100.0mbit burst 15000 limit 1926000.0
+2026-12-01 04:31:56,208 [INFO] configure_bottleneck: tc qdisc add dev bs_l_10_2-eth1 root handle 10: netem  delay 20.0ms limit 50000
+2026-12-01 04:31:56,211 [INFO] configure_bottleneck: tc qdisc add dev bs_l_10_1-eth1 root handle 1:0 tbf rate 100.0mbit burst 15000 limit 1926000.0
+2026-12-01 04:31:56,297 [INFO] configure_routing: Configuring routing for GenericConfig...
+2026-12-01 04:31:56,314 [INFO] __init__: Saving experiment outputs to /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_poll_h3_n8_l1/rep5
+2026-12-01 04:31:56,316 [ERROR] command_global: Got error (rc=255) when running cmd: 'sysctl net.mptcp.mptcp_path_manager', stderr: 'sysctl: cannot stat /proc/sys/net/mptcp/mptcp_path_manager: No such file or directory'
+2026-12-01 04:31:56,318 [INFO] setup_sysctl: Detected MPTCP generation: UPSTREAM
+2026-12-01 04:31:56,322 [WARNING] _save_sysctl: Unable to read sysctl net.mptcp.path_manager (ns=True, who=c0)
+2026-12-01 04:31:56,324 [WARNING] _save_sysctl: Unable to read sysctl net.mptcp.path_manager (ns=True, who=c1)
+2026-12-01 04:31:56,326 [WARNING] _save_sysctl: Unable to read sysctl net.mptcp.path_manager (ns=True, who=c2)
+2026-12-01 04:31:56,328 [WARNING] _save_sysctl: Unable to read sysctl net.mptcp.path_manager (ns=True, who=c3)
+2026-12-01 04:31:56,330 [WARNING] _save_sysctl: Unable to read sysctl net.mptcp.path_manager (ns=True, who=c4)
+2026-12-01 04:31:56,332 [WARNING] _save_sysctl: Unable to read sysctl net.mptcp.path_manager (ns=True, who=c5)
+2026-12-01 04:31:56,334 [WARNING] _save_sysctl: Unable to read sysctl net.mptcp.path_manager (ns=True, who=c6)
+2026-12-01 04:31:56,336 [WARNING] _save_sysctl: Unable to read sysctl net.mptcp.path_manager (ns=True, who=c7)
+2026-12-01 04:31:56,338 [WARNING] _save_sysctl: Unable to read sysctl net.mptcp.path_manager (ns=True, who=s0)
+2026-12-01 04:31:56,340 [WARNING] _save_sysctl: Unable to read sysctl net.mptcp.path_manager (ns=True, who=s1)
+2026-12-01 04:31:56,395 [INFO] run_netem_at: No need to change netem
+2026-12-01 04:31:56,395 [INFO] prepare: Preparing WorkloadExp...
+2026-12-01 04:31:56,396 [INFO] run: Running WorkloadExp...
+2026-12-01 04:35:08,682 [INFO] clean: Cleaning up WorkloadExp...
+2026-12-01 04:35:12,374 [INFO] main: cleanup mininet
+Execution complete. Summary: Valid Custom Workload; UnappliedParams(10) (Goodput: N/A)

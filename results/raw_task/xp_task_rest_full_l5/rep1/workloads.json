@@ -1,0 +1,20 @@
+{
+  "xp_type": "workload_exp",
+  "duration": 45,
+  "workloads": [
+    {
+      "index": 0,
+      "node": "s0",
+      "kind": "custom_server",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/cloudgw -certs /home/user/Desktop/test/rpcbench_ext/certs -bind 0.0.0.0 -modes rest",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/cloudgw -certs /home/user/Desktop/test/rpcbench_ext/certs -bind 0.0.0.0 -modes rest"
+    },
+    {
+      "index": 1,
+      "node": "c0",
+      "kind": "custom_client",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/edgegw -server {server_ip:s0} -mode rest -streams 8 -batch 20 -pad 0 -inflight 1 -duration 30s -warmup 5s -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -label task-rest-full-loss5 -template /home/user/Desktop/test/rpcbench_ext/templates/agent_4k.txt -template-mode full -out {output_dir}/rpcbench.json -param loss_pct=5.0 -param regime=task -param tmode=full -param streams=8",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/edgegw -server 10.0.2.2 -mode rest -streams 8 -batch 20 -pad 0 -inflight 1 -duration 30s -warmup 5s -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -label task-rest-full-loss5 -template /home/user/Desktop/test/rpcbench_ext/templates/agent_4k.txt -template-mode full -out /home/user/Desktop/gaia-experiment-main/output/task/xp_task_rest_full_l5/rep1/rpcbench.json -param loss_pct=5.0 -param regime=task -param tmode=full -param streams=8"
+    }
+  ]
+}

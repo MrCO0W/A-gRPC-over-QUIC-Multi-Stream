@@ -1,0 +1,1765 @@
+{
+ "modes": "rest",
+ "params": {
+  "alpha": 0.2,
+  "cloud": "10.0.2.3",
+  "qmax": 64,
+  "service_jitter": 0.2,
+  "service_ms": 800,
+  "workers": 1
+ },
+ "requests": [
+  {
+   "agent": "c0",
+   "event": 0,
+   "kind": "naive",
+   "where": "local",
+   "t": 13.533525618,
+   "wait_ms": 0.000772,
+   "svc_ms": 834.356674,
+   "total_ms": 834.358295,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 0,
+   "kind": "naive",
+   "where": "local",
+   "t": 14.533398492,
+   "wait_ms": 0.031609,
+   "svc_ms": 941.163879,
+   "total_ms": 941.196547,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 0,
+   "kind": "naive",
+   "where": "local",
+   "t": 15.533489,
+   "wait_ms": 0.000449,
+   "svc_ms": 852.929194,
+   "total_ms": 852.930727,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 1,
+   "kind": "naive",
+   "where": "local",
+   "t": 32.633242206,
+   "wait_ms": 0.00045,
+   "svc_ms": 780.460205,
+   "total_ms": 780.461593,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 1,
+   "kind": "naive",
+   "where": "local",
+   "t": 33.633755085,
+   "wait_ms": 0.000467,
+   "svc_ms": 776.184684,
+   "total_ms": 776.186174,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 1,
+   "kind": "naive",
+   "where": "local",
+   "t": 34.633977748,
+   "wait_ms": 0.00052,
+   "svc_ms": 860.603574,
+   "total_ms": 860.605354,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 2,
+   "kind": "naive",
+   "where": "local",
+   "t": 67.33418901,
+   "wait_ms": 0.000518,
+   "svc_ms": 662.079975,
+   "total_ms": 662.081214,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 2,
+   "kind": "naive",
+   "where": "local",
+   "t": 68.333767878,
+   "wait_ms": 0.00044,
+   "svc_ms": 690.092745,
+   "total_ms": 690.094104,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 2,
+   "kind": "naive",
+   "where": "local",
+   "t": 69.433689607,
+   "wait_ms": 0.000446,
+   "svc_ms": 671.27333,
+   "total_ms": 671.274612,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 3,
+   "kind": "naive",
+   "where": "local",
+   "t": 99.933510169,
+   "wait_ms": 0.000483,
+   "svc_ms": 737.011213,
+   "total_ms": 737.012687,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 3,
+   "kind": "naive",
+   "where": "local",
+   "t": 101.034178997,
+   "wait_ms": 0.000552,
+   "svc_ms": 805.338959,
+   "total_ms": 805.340553,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 3,
+   "kind": "naive",
+   "where": "local",
+   "t": 102.133599367,
+   "wait_ms": 0.000427,
+   "svc_ms": 900.781335,
+   "total_ms": 900.782847,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 4,
+   "kind": "naive",
+   "where": "local",
+   "t": 118.633564454,
+   "wait_ms": 0.000439,
+   "svc_ms": 709.024184,
+   "total_ms": 709.025293,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 4,
+   "kind": "naive",
+   "where": "local",
+   "t": 119.734035866,
+   "wait_ms": 0.000479,
+   "svc_ms": 762.40447,
+   "total_ms": 762.405948,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 4,
+   "kind": "naive",
+   "where": "local",
+   "t": 120.834263433,
+   "wait_ms": 0.000488,
+   "svc_ms": 742.10323,
+   "total_ms": 742.104521,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 5,
+   "kind": "naive",
+   "where": "local",
+   "t": 153.033639376,
+   "wait_ms": 0.000517,
+   "svc_ms": 790.784745,
+   "total_ms": 790.78618,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 5,
+   "kind": "naive",
+   "where": "local",
+   "t": 154.134097498,
+   "wait_ms": 0.000456,
+   "svc_ms": 730.86086,
+   "total_ms": 730.862305,
+   "late": false
+  },
+  {
+   "agent": "c0",
+   "event": 5,
+   "kind": "naive",
+   "where": "local",
+   "t": 155.233736598,
+   "wait_ms": 0.000434,
+   "svc_ms": 734.471376,
+   "total_ms": 734.472848,
+   "late": false
+  }
+ ],
+ "role": "edge",
+ "schema": "rpcbench.ma.master/1",
+ "timeline": [
+  {
+   "t": 1.001525926,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 0
+  },
+  {
+   "t": 2.000898846,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 0
+  },
+  {
+   "t": 3.001096328,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 940
+  },
+  {
+   "t": 4.000906102,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 2560
+  },
+  {
+   "t": 5.001262188,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 4260
+  },
+  {
+   "t": 6.00064355,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 5820
+  },
+  {
+   "t": 7.001382353,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 7520
+  },
+  {
+   "t": 8.001666439,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 8920
+  },
+  {
+   "t": 9.001165489,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 10760
+  },
+  {
+   "t": 10.001016859,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 12340
+  },
+  {
+   "t": 11.001318254,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 14220
+  },
+  {
+   "t": 12.001207225,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 15840
+  },
+  {
+   "t": 13.001568494,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 0,
+   "delegated": 0,
+   "tel_msgs": 17440
+  },
+  {
+   "t": 14.001013453,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 1,
+   "delegated": 0,
+   "tel_msgs": 19080
+  },
+  {
+   "t": 15.001426008,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 2,
+   "delegated": 0,
+   "tel_msgs": 20820
+  },
+  {
+   "t": 16.001026966,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 22740
+  },
+  {
+   "t": 17.001483034,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 24700
+  },
+  {
+   "t": 18.000910368,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 26560
+  },
+  {
+   "t": 19.00086311,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 28160
+  },
+  {
+   "t": 20.001449749,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 29720
+  },
+  {
+   "t": 21.001136021,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 31600
+  },
+  {
+   "t": 22.000929795,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 33260
+  },
+  {
+   "t": 23.001516257,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 35100
+  },
+  {
+   "t": 24.001399536,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 37060
+  },
+  {
+   "t": 25.001160683,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 38920
+  },
+  {
+   "t": 26.001003126,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 40480
+  },
+  {
+   "t": 27.001367183,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 42380
+  },
+  {
+   "t": 28.00070761,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 44260
+  },
+  {
+   "t": 29.00112261,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 45980
+  },
+  {
+   "t": 30.001026928,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 47720
+  },
+  {
+   "t": 31.00099674,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 49320
+  },
+  {
+   "t": 32.001498118,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 3,
+   "delegated": 0,
+   "tel_msgs": 50980
+  },
+  {
+   "t": 33.001333513,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 4,
+   "delegated": 0,
+   "tel_msgs": 52480
+  },
+  {
+   "t": 34.001568801,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 5,
+   "delegated": 0,
+   "tel_msgs": 54280
+  },
+  {
+   "t": 35.001546771,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 55900
+  },
+  {
+   "t": 36.001299287,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 57620
+  },
+  {
+   "t": 37.000983353,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 59300
+  },
+  {
+   "t": 38.000867047,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 61180
+  },
+  {
+   "t": 39.001191019,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 62780
+  },
+  {
+   "t": 40.001075499,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 64600
+  },
+  {
+   "t": 41.000923102,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 66240
+  },
+  {
+   "t": 42.00123275,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 68060
+  },
+  {
+   "t": 43.001329034,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 69540
+  },
+  {
+   "t": 44.001175145,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 71060
+  },
+  {
+   "t": 45.001526254,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 72640
+  },
+  {
+   "t": 46.000821566,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 74040
+  },
+  {
+   "t": 47.000975808,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 75860
+  },
+  {
+   "t": 48.000890262,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 77680
+  },
+  {
+   "t": 49.001413209,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 79520
+  },
+  {
+   "t": 50.001145015,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 81200
+  },
+  {
+   "t": 51.00102783,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 83020
+  },
+  {
+   "t": 52.001466552,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 84580
+  },
+  {
+   "t": 53.000965401,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 86520
+  },
+  {
+   "t": 54.000728012,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 88180
+  },
+  {
+   "t": 55.000925799,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 89960
+  },
+  {
+   "t": 56.00065552,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 91740
+  },
+  {
+   "t": 57.000872137,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 93420
+  },
+  {
+   "t": 58.001102941,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 94880
+  },
+  {
+   "t": 59.00091224,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 96480
+  },
+  {
+   "t": 60.001652192,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 98200
+  },
+  {
+   "t": 61.001175239,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 99960
+  },
+  {
+   "t": 62.001340537,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 101720
+  },
+  {
+   "t": 63.001400952,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 103100
+  },
+  {
+   "t": 64.001438321,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 104720
+  },
+  {
+   "t": 65.001403246,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 106560
+  },
+  {
+   "t": 66.001415826,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 108200
+  },
+  {
+   "t": 67.001626894,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 6,
+   "delegated": 0,
+   "tel_msgs": 109800
+  },
+  {
+   "t": 68.001734448,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 7,
+   "delegated": 0,
+   "tel_msgs": 111520
+  },
+  {
+   "t": 69.001050776,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 8,
+   "delegated": 0,
+   "tel_msgs": 113240
+  },
+  {
+   "t": 70.000755532,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 114840
+  },
+  {
+   "t": 71.001256165,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 115960
+  },
+  {
+   "t": 72.001537754,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 117320
+  },
+  {
+   "t": 73.001481376,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 119160
+  },
+  {
+   "t": 74.001651209,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 120920
+  },
+  {
+   "t": 75.001543595,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 122600
+  },
+  {
+   "t": 76.000665478,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 124100
+  },
+  {
+   "t": 77.000926842,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 125940
+  },
+  {
+   "t": 78.00143123,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 127620
+  },
+  {
+   "t": 79.00144921,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 129380
+  },
+  {
+   "t": 80.001352371,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 130880
+  },
+  {
+   "t": 81.001040884,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 132520
+  },
+  {
+   "t": 82.00153242,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 134140
+  },
+  {
+   "t": 83.000832574,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 135960
+  },
+  {
+   "t": 84.000962479,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 137500
+  },
+  {
+   "t": 85.000837903,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 139280
+  },
+  {
+   "t": 86.001298298,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 141140
+  },
+  {
+   "t": 87.00123474,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 142560
+  },
+  {
+   "t": 88.001530336,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 144360
+  },
+  {
+   "t": 89.001559276,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 145880
+  },
+  {
+   "t": 90.001533201,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 147580
+  },
+  {
+   "t": 91.000804862,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 149220
+  },
+  {
+   "t": 92.001178717,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 150880
+  },
+  {
+   "t": 93.00151248,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 152020
+  },
+  {
+   "t": 94.001234534,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 153780
+  },
+  {
+   "t": 95.001006556,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 155300
+  },
+  {
+   "t": 96.001676945,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 157000
+  },
+  {
+   "t": 97.001251325,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 158820
+  },
+  {
+   "t": 98.001155318,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 160100
+  },
+  {
+   "t": 99.000857044,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 9,
+   "delegated": 0,
+   "tel_msgs": 161800
+  },
+  {
+   "t": 100.000667716,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 10,
+   "delegated": 0,
+   "tel_msgs": 163480
+  },
+  {
+   "t": 101.001425629,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 10,
+   "delegated": 0,
+   "tel_msgs": 164940
+  },
+  {
+   "t": 102.001384373,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 11,
+   "delegated": 0,
+   "tel_msgs": 166800
+  },
+  {
+   "t": 103.001650372,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 168560
+  },
+  {
+   "t": 104.001441207,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 170260
+  },
+  {
+   "t": 105.001256043,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 172020
+  },
+  {
+   "t": 106.001500889,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 173880
+  },
+  {
+   "t": 107.000740378,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 175520
+  },
+  {
+   "t": 108.001628894,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 177440
+  },
+  {
+   "t": 109.00136458,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 179400
+  },
+  {
+   "t": 110.001051111,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 180920
+  },
+  {
+   "t": 111.001596523,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 182780
+  },
+  {
+   "t": 112.001558212,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 184440
+  },
+  {
+   "t": 113.001404443,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 185840
+  },
+  {
+   "t": 114.000837543,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 187700
+  },
+  {
+   "t": 115.000966427,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 189020
+  },
+  {
+   "t": 116.001450377,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 190380
+  },
+  {
+   "t": 117.001053413,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 191820
+  },
+  {
+   "t": 118.002264248,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 12,
+   "delegated": 0,
+   "tel_msgs": 193580
+  },
+  {
+   "t": 119.001539452,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 13,
+   "delegated": 0,
+   "tel_msgs": 195160
+  },
+  {
+   "t": 120.001035344,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 14,
+   "delegated": 0,
+   "tel_msgs": 196880
+  },
+  {
+   "t": 121.001517147,
+   "queued": 0,
+   "busy": 1,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 198460
+  },
+  {
+   "t": 122.001503424,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 200180
+  },
+  {
+   "t": 123.000660546,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 201980
+  },
+  {
+   "t": 124.000994243,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 203720
+  },
+  {
+   "t": 125.001250311,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 205640
+  },
+  {
+   "t": 126.001302299,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 207560
+  },
+  {
+   "t": 127.001533423,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 209160
+  },
+  {
+   "t": 128.000798326,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 210920
+  },
+  {
+   "t": 129.001156912,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 212440
+  },
+  {
+   "t": 130.000808038,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 214200
+  },
+  {
+   "t": 131.001427039,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 215980
+  },
+  {
+   "t": 132.00145923,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 217680
+  },
+  {
+   "t": 133.001673115,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 218900
+  },
+  {
+   "t": 134.000948914,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 220660
+  },
+  {
+   "t": 135.000613266,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 222240
+  },
+  {
+   "t": 136.001148299,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 223780
+  },
+  {
+   "t": 137.001278499,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 225240
+  },
+  {
+   "t": 138.00100164,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 227040
+  },
+  {
+   "t": 139.001426779,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 228720
+  },
+  {
+   "t": 140.001046234,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 230320
+  },
+  {
+   "t": 141.001352415,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 232060
+  },
+  {
+   "t": 142.001354659,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 233740
+  },
+  {
+   "t": 143.000814964,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 235480
+  },
+  {
+   "t": 144.001015098,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 237100
+  },
+  {
+   "t": 145.001078128,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 238880
+  },
+  {
+   "t": 146.001364886,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 240500
+  },
+  {
+   "t": 147.0014739,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 242260
+  },
+  {
+   "t": 148.00064756,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 244080
+  },
+  {
+   "t": 149.001004286,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 245800
+  },
+  {
+   "t": 150.001237799,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 247620
+  },
+  {
+   "t": 151.001554392,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 249320
+  },
+  {
+   "t": 152.001173884,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 251100
+  },
+  {
+   "t": 153.000918316,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 15,
+   "delegated": 0,
+   "tel_msgs": 252960
+  },
+  {
+   "t": 154.00149006,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 16,
+   "delegated": 0,
+   "tel_msgs": 254720
+  },
+  {
+   "t": 155.001385724,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 17,
+   "delegated": 0,
+   "tel_msgs": 256200
+  },
+  {
+   "t": 156.001009363,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 257880
+  },
+  {
+   "t": 157.000800312,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 259680
+  },
+  {
+   "t": 158.002239428,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 261140
+  },
+  {
+   "t": 159.001427801,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 262640
+  },
+  {
+   "t": 160.001299594,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 264140
+  },
+  {
+   "t": 161.001014627,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 265520
+  },
+  {
+   "t": 162.001198191,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 267060
+  },
+  {
+   "t": 163.000743449,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 268920
+  },
+  {
+   "t": 164.000829582,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 270500
+  },
+  {
+   "t": 165.001493673,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 272280
+  },
+  {
+   "t": 166.001662175,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 273920
+  },
+  {
+   "t": 167.001002454,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 275820
+  },
+  {
+   "t": 168.001224324,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 277580
+  },
+  {
+   "t": 169.001292753,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 278920
+  },
+  {
+   "t": 170.000806403,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 280680
+  },
+  {
+   "t": 171.001066907,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 282280
+  },
+  {
+   "t": 172.000938408,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 283780
+  },
+  {
+   "t": 173.001554211,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 285500
+  },
+  {
+   "t": 174.001287132,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 287040
+  },
+  {
+   "t": 175.000697223,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 288640
+  },
+  {
+   "t": 176.002089413,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 290280
+  },
+  {
+   "t": 177.001382993,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 291940
+  },
+  {
+   "t": 178.001470164,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 293480
+  },
+  {
+   "t": 179.000716065,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 295020
+  },
+  {
+   "t": 180.000833347,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 296720
+  },
+  {
+   "t": 181.001490709,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 298140
+  },
+  {
+   "t": 182.001500213,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 299820
+  },
+  {
+   "t": 183.000760307,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 301460
+  },
+  {
+   "t": 184.000938605,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 302860
+  },
+  {
+   "t": 185.001498937,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 304480
+  },
+  {
+   "t": 186.000691137,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 306280
+  },
+  {
+   "t": 187.001150073,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 307860
+  },
+  {
+   "t": 188.00116437,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 309680
+  },
+  {
+   "t": 189.000647031,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 311300
+  },
+  {
+   "t": 190.001125383,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 313140
+  },
+  {
+   "t": 191.001126458,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 314620
+  },
+  {
+   "t": 192.001417837,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 316260
+  },
+  {
+   "t": 193.000889733,
+   "queued": 0,
+   "busy": 0,
+   "reqs": 18,
+   "delegated": 0,
+   "tel_msgs": 317240
+  }
+ ],
+ "totals": {
+  "delegated": 0,
+  "requests": 18,
+  "telemetry_msgs": 317240
+ },
+ "uptime_s": 193.01479371
+}

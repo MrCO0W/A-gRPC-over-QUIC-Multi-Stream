@@ -32,9 +32,9 @@ def panel(ax, title, shared, foot, unit, stall_all=False):
     ax.set_xlim(-0.15, 12.15); ax.set_ylim(-2.0, 5.2); ax.axis("off")
     ax.text(0, 5.0, title, fontsize=7.8, fontweight="bold", va="bottom")
     ax.add_patch(FancyBboxPatch((0, 0), 1.3, 4.4, boxstyle="round,pad=0.05", fc="white", ec="#999", lw=0.8))
-    ax.text(0.65, 2.2, "Edge", ha="center", va="center", fontsize=6.5)
+    ax.text(0.65, 2.2, "Edge\nAgent", ha="center", va="center", fontsize=5.7, linespacing=1.1)
     ax.add_patch(FancyBboxPatch((10.7, 0), 1.3, 4.4, boxstyle="round,pad=0.05", fc="white", ec="#999", lw=0.8))
-    ax.text(11.35, 2.2, "Cloud", ha="center", va="center", fontsize=6.5)
+    ax.text(11.35, 2.2, "Edge\nMaster", ha="center", va="center", fontsize=5.7, linespacing=1.1)
     if shared:
         ax.add_patch(FancyBboxPatch((1.6, 0.05), 8.8, 4.3, boxstyle="round,pad=0.05", fc="#f4f4f4", ec="#aaa", lw=0.8))
     else:

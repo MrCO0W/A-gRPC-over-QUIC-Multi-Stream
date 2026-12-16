@@ -1,0 +1,97 @@
+{
+ "detector": "naive",
+ "events": [
+  {
+   "idx": 0,
+   "type": "partial",
+   "onset_s": 19.869553487671496,
+   "dur_s": 17.862762937872848,
+   "cross_s": 20.400061677,
+   "detect_s": 20.400061677,
+   "first_req_s": 20.400061677,
+   "first_decision_s": 21.786854079,
+   "resolved_s": 24.9000629,
+   "final": "RESOLVED",
+   "requests": 4,
+   "decisions": 4,
+   "local": 2,
+   "cloud": 2,
+   "late": 2,
+   "reevals": 0,
+   "reaction_ms": 1386.7924020000012,
+   "resolve_ms": 4500.001223000002
+  },
+  {
+   "idx": 1,
+   "type": "normal",
+   "onset_s": 122.55668528119757,
+   "dur_s": 17.583947753777355,
+   "cross_s": 123.10006377,
+   "detect_s": 123.10006377,
+   "first_req_s": 123.10006377,
+   "first_decision_s": 124.597343614,
+   "resolved_s": 127.00006157,
+   "final": "RESOLVED",
+   "requests": 3,
+   "decisions": 3,
+   "local": 3,
+   "cloud": 0,
+   "late": 0,
+   "reevals": 0,
+   "reaction_ms": 1497.2798439999906,
+   "resolve_ms": 3899.997799999994
+  },
+  {
+   "idx": 2,
+   "type": "normal",
+   "onset_s": 152.33825858949987,
+   "dur_s": 18.582239439787113,
+   "cross_s": 152.900063153,
+   "detect_s": 152.900063153,
+   "first_req_s": 152.900063153,
+   "first_decision_s": 154.438111206,
+   "resolved_s": 156.900062798,
+   "final": "RESOLVED",
+   "requests": 3,
+   "decisions": 3,
+   "local": 3,
+   "cloud": 0,
+   "late": 1,
+   "reevals": 0,
+   "reaction_ms": 1538.0480530000114,
+   "resolve_ms": 3999.9996450000026
+  }
+ ],
+ "id": "c6",
+ "mode": "rest",
+ "params": {
+  "deadline_ms": 2000,
+  "duration_s": 180,
+  "extra": {
+   "loss_pct": "0.0",
+   "n": "8"
+  },
+  "fix": 27,
+  "max_reeval": 2,
+  "mean_gap_s": 10,
+  "mix": "0.6,0.3,0.1",
+  "naive_interval_s": 1,
+  "poll_interval_s": 5,
+  "task_streams": 8,
+  "tel_streams": 4,
+  "threshold": 30,
+  "warmup_s": 10
+ },
+ "rep": 3,
+ "schema": "rpcbench.ma.agent/1",
+ "seed": 3007,
+ "totals": {
+  "by_kind": {
+   "naive": 10
+  },
+  "errors": 0,
+  "requests": 10,
+  "stream_wait_p99_ms": 0.000589,
+  "tel_msgs_per_s": 1969.7777777777778
+ }
+}

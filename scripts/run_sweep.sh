@@ -24,6 +24,7 @@ set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 MANIFEST="${MANIFEST:-$HERE/manifest.json}"
 ONLY="${ONLY:-}"
+DONE_FILE="${DONE_FILE:-rpcbench.json}"   # 실험 M: DONE_FILE=summary.json
 
 if [[ ! -f "$MANIFEST" ]]; then
   echo "error: manifest not found at $MANIFEST" >&2
@@ -58,7 +59,7 @@ fi
 
 mkdir -p "$OUT_ROOT"
 SUMMARY="$OUT_ROOT/sweep.log"
-: > "$SUMMARY"
+echo "== $(date "+%F %T") start (DONE_FILE=$DONE_FILE)" >> "$SUMMARY"
 
 # Preflight once per topology rather than once per run: the reachability gate
 # is a property of the topology, and at 5 % loss it is slow enough to matter.
@@ -98,7 +99,7 @@ while IFS=$'\t' read -r NAME TOPO XP; do
   IDX=$((IDX + 1))
   for rep in $(seq 1 "$REPEATS"); do
     OUT="$OUT_ROOT/$NAME/rep$rep"
-    if [[ -f "$OUT/rpcbench.json" ]]; then
+    if [[ -f "$OUT/$DONE_FILE" ]]; then
       echo "[$IDX/$TOTAL rep$rep] $NAME - already done, skipping"
       continue
     fi
@@ -109,7 +110,10 @@ while IFS=$'\t' read -r NAME TOPO XP; do
         --skip-preflight --allow-custom-cmd > "$OUT/exec.log" 2>&1
     RC=$?
     ELAPSED=$(( $(date +%s) - START ))
-    if [[ -f "$OUT/rpcbench.json" ]]; then
+    if [[ -f "$OUT/$DONE_FILE" ]]; then
+      if [[ "$DONE_FILE" != "rpcbench.json" ]]; then
+        LINE="  ok  ($DONE_FILE written)"
+      else
       LINE=$("$PY" - "$OUT/rpcbench.json" <<'PYEOF'
 import json,sys
 d=json.load(open(sys.argv[1]))
@@ -119,6 +123,7 @@ print("  ok  goodput=%7.2f Mbps  msg/s=%9.0f  rtt_p50=%7.2f ms  rtt_p99=%8.2f ms
          d["hol"]["stall_correlation"]))
 PYEOF
 )
+      fi
       echo "$LINE  (${ELAPSED}s)"
       echo -e "$NAME\trep$rep\tok\t$LINE" >> "$SUMMARY"
     else

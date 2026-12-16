@@ -1,0 +1,135 @@
+{
+  "schema": "rpcbench.task.manifest/1",
+  "gaia": "/home/user/Desktop/gaia-experiment-main",
+  "rpcbench": "/home/user/Desktop/test/rpcbench_ext",
+  "repeats": 5,
+  "template": "/home/user/Desktop/test/rpcbench_ext/templates/agent_4k.txt",
+  "template_bytes": 3739,
+  "topologies": {
+    "0": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l0",
+    "1": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l1",
+    "5": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l5"
+  },
+  "runs": [
+    {
+      "name": "xp_task_rest_full_l0",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l0",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_rest_full_l0",
+      "mode": "rest",
+      "tmode": "full",
+      "loss_pct": 0.0
+    },
+    {
+      "name": "xp_task_grpc_full_l0",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l0",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_grpc_full_l0",
+      "mode": "grpc",
+      "tmode": "full",
+      "loss_pct": 0.0
+    },
+    {
+      "name": "xp_task_h3_full_l0",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l0",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_h3_full_l0",
+      "mode": "h3",
+      "tmode": "full",
+      "loss_pct": 0.0
+    },
+    {
+      "name": "xp_task_h3_ref_l0",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l0",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_h3_ref_l0",
+      "mode": "h3",
+      "tmode": "ref",
+      "loss_pct": 0.0
+    },
+    {
+      "name": "xp_task_h3_refpack_l0",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l0",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_h3_refpack_l0",
+      "mode": "h3",
+      "tmode": "refpack",
+      "loss_pct": 0.0
+    },
+    {
+      "name": "xp_task_rest_full_l1",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l1",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_rest_full_l1",
+      "mode": "rest",
+      "tmode": "full",
+      "loss_pct": 1.0
+    },
+    {
+      "name": "xp_task_grpc_full_l1",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l1",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_grpc_full_l1",
+      "mode": "grpc",
+      "tmode": "full",
+      "loss_pct": 1.0
+    },
+    {
+      "name": "xp_task_h3_full_l1",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l1",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_h3_full_l1",
+      "mode": "h3",
+      "tmode": "full",
+      "loss_pct": 1.0
+    },
+    {
+      "name": "xp_task_h3_ref_l1",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l1",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_h3_ref_l1",
+      "mode": "h3",
+      "tmode": "ref",
+      "loss_pct": 1.0
+    },
+    {
+      "name": "xp_task_h3_refpack_l1",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l1",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_h3_refpack_l1",
+      "mode": "h3",
+      "tmode": "refpack",
+      "loss_pct": 1.0
+    },
+    {
+      "name": "xp_task_rest_full_l5",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l5",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_rest_full_l5",
+      "mode": "rest",
+      "tmode": "full",
+      "loss_pct": 5.0
+    },
+    {
+      "name": "xp_task_grpc_full_l5",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l5",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_grpc_full_l5",
+      "mode": "grpc",
+      "tmode": "full",
+      "loss_pct": 5.0
+    },
+    {
+      "name": "xp_task_h3_full_l5",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l5",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_h3_full_l5",
+      "mode": "h3",
+      "tmode": "full",
+      "loss_pct": 5.0
+    },
+    {
+      "name": "xp_task_h3_ref_l5",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l5",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_h3_ref_l5",
+      "mode": "h3",
+      "tmode": "ref",
+      "loss_pct": 5.0
+    },
+    {
+      "name": "xp_task_h3_refpack_l5",
+      "topo": "/home/user/Desktop/gaia-experiment-main/config/topo/topo_task_l5",
+      "xp": "/home/user/Desktop/gaia-experiment-main/config/xp/xp_task_h3_refpack_l5",
+      "mode": "h3",
+      "tmode": "refpack",
+      "loss_pct": 5.0
+    }
+  ]
+}

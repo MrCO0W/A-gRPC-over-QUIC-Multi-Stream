@@ -1,0 +1,76 @@
+{
+  "xp_type": "workload_exp",
+  "duration": 200,
+  "workloads": [
+    {
+      "index": 0,
+      "node": "s1",
+      "kind": "custom_server",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/mastersim -role cloud -modes h3 -workers 4 -service-ms 300 -certs /home/user/Desktop/test/rpcbench_ext/certs -out {output_dir}",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/mastersim -role cloud -modes h3 -workers 4 -service-ms 300 -certs /home/user/Desktop/test/rpcbench_ext/certs -out /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_ded_h3_n8_l0/rep5"
+    },
+    {
+      "index": 1,
+      "node": "s0",
+      "kind": "custom_server",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/mastersim -role edge -modes h3 -workers 1 -qmax 64 -service-ms 800 -cloud 10.0.2.3 -cloud-server-name 10.0.2.2 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -certs /home/user/Desktop/test/rpcbench_ext/certs -out {output_dir}",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/mastersim -role edge -modes h3 -workers 1 -qmax 64 -service-ms 800 -cloud 10.0.2.3 -cloud-server-name 10.0.2.2 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -certs /home/user/Desktop/test/rpcbench_ext/certs -out /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_ded_h3_n8_l0/rep5"
+    },
+    {
+      "index": 2,
+      "node": "c0",
+      "kind": "custom_client",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c0 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out {output_dir}/agent_c0.json -param loss_pct=0.0 -param n=8",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c0 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_ded_h3_n8_l0/rep5/agent_c0.json -param loss_pct=0.0 -param n=8"
+    },
+    {
+      "index": 3,
+      "node": "c1",
+      "kind": "custom_client",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c1 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out {output_dir}/agent_c1.json -param loss_pct=0.0 -param n=8",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c1 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_ded_h3_n8_l0/rep5/agent_c1.json -param loss_pct=0.0 -param n=8"
+    },
+    {
+      "index": 4,
+      "node": "c2",
+      "kind": "custom_client",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c2 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out {output_dir}/agent_c2.json -param loss_pct=0.0 -param n=8",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c2 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_ded_h3_n8_l0/rep5/agent_c2.json -param loss_pct=0.0 -param n=8"
+    },
+    {
+      "index": 5,
+      "node": "c3",
+      "kind": "custom_client",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c3 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out {output_dir}/agent_c3.json -param loss_pct=0.0 -param n=8",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c3 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_ded_h3_n8_l0/rep5/agent_c3.json -param loss_pct=0.0 -param n=8"
+    },
+    {
+      "index": 6,
+      "node": "c4",
+      "kind": "custom_client",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c4 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out {output_dir}/agent_c4.json -param loss_pct=0.0 -param n=8",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c4 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_ded_h3_n8_l0/rep5/agent_c4.json -param loss_pct=0.0 -param n=8"
+    },
+    {
+      "index": 7,
+      "node": "c5",
+      "kind": "custom_client",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c5 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out {output_dir}/agent_c5.json -param loss_pct=0.0 -param n=8",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c5 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_ded_h3_n8_l0/rep5/agent_c5.json -param loss_pct=0.0 -param n=8"
+    },
+    {
+      "index": 8,
+      "node": "c6",
+      "kind": "custom_client",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c6 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out {output_dir}/agent_c6.json -param loss_pct=0.0 -param n=8",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c6 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_ded_h3_n8_l0/rep5/agent_c6.json -param loss_pct=0.0 -param n=8"
+    },
+    {
+      "index": 9,
+      "node": "c7",
+      "kind": "custom_client",
+      "raw_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c7 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out {output_dir}/agent_c7.json -param loss_pct=0.0 -param n=8",
+      "bound_command": "/home/user/Desktop/test/rpcbench_ext/bin/agentsim -id c7 -server 10.0.2.2 -mode h3 -ca /home/user/Desktop/test/rpcbench_ext/certs/ca.pem -server-name 10.0.2.2 -detector ded -seed 1 -duration 180s -warmup 10s -mean-gap 10s -deadline 2000ms -out /home/user/Desktop/gaia-experiment-main/output/ma/xp_ma_ded_h3_n8_l0/rep5/agent_c7.json -param loss_pct=0.0 -param n=8"
+    }
+  ]
+}
