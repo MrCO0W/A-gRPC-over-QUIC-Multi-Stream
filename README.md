@@ -1,9 +1,9 @@
-# Event-Driven gRPC-over-QUIC Gateway for Multi-Agent AIoT Services
+# gRPC over QUIC for AIoT Multi-Agent Services: Testbed and Data
 
 Testbed, experiment scripts and measured data for the paper
 
-> G.-S. Shin, J.-H. Jung, D.-K. Choi and S.-J. Koh, "Event-Driven gRPC-over-QUIC Gateway
-> Architecture for Multi-Agent AIoT Services in IoT Networks,"
+> G.-S. Shin, J.-H. Jung, D.-K. Choi and S.-J. Koh, "Use of gRPC over QUIC for AIoT
+> Multi-Agent Services,"
 > submitted to *Computers and Electrical Engineering*, 2026.
 
 A preliminary version of the transport comparison (Experiment A) has been accepted at
